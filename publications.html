@@ -109,6 +109,7 @@
         </button>
         <ul id="nav-menu" class="nav-links" role="list">
           <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#research">Research</a></li>
           <li><a href="publications.html" aria-current="page">Publications</a></li>
           <li><a href="cv.html">CV</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -138,7 +139,7 @@
       <div class="container">
         <p class="page-eyebrow">Publications</p>
         <h1 class="page-title">Selected papers &amp; preprints.</h1>
-        <p class="page-lede">Peer-reviewed papers, preprints, and ongoing work. Most recent first.</p>
+        <p class="page-lede">Published research and preprints, most recent first.</p>
       </div>
     </header>
 
@@ -148,6 +149,41 @@
           <!-- ===== 2026 ===== -->
           <div class="pub-year-group fade-in">
             <h2 class="pub-year">2026</h2>
+
+            <article class="pub-entry" id="paper-coretab">
+              <h3 class="pub-title">
+                <a href="#paper-coretab"
+                  >Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs</a
+                >
+              </h3>
+              <p class="pub-authors">
+                Janis Zenkner, Christian Bartelt, <span class="me">Markus Herre</span>, Mihail Birsan
+              </p>
+              <p class="pub-venue">arXiv preprint (December 2026)</p>
+              <div class="prose pub-abstract-full" style="margin-top: 0.75rem">
+                <p style="font-size: var(--t-base); color: var(--text-2); max-width: none">
+                  We investigate whether LLM agents can construct sparse neural networks directly in weight space
+                  without gradient-based fitting. On 30 binary classification tasks from TabArena, the resulting
+                  networks offer a competitive accuracy-efficiency trade-off and run on CPUs without the LLM or training
+                  data at inference time.
+                </p>
+              </div>
+              <div class="pub-actions">
+                <a href="https://arxiv.org/pdf/2612.01168" rel="external">PDF</a>
+                <a href="https://arxiv.org/abs/2612.01168" rel="external">arXiv</a>
+                <a href="https://www.core-network.ai/core-tab" rel="external">CORE Tab</a>
+                <button class="pub-bibtex-toggle" aria-expanded="false" aria-controls="bib-coretab">BibTeX</button>
+              </div>
+              <pre class="pub-bibtex" id="bib-coretab" hidden>
+@article{zenkner2026neural,
+  title   = {Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs},
+  author  = {Janis Zenkner and Christian Bartelt and Markus Herre and Mihail Birsan},
+  journal = {arXiv preprint arXiv:2612.01168},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.01168}
+}</pre
+              >
+            </article>
 
             <article class="pub-entry" id="paper-tabarena">
               <h3 class="pub-title">
@@ -216,9 +252,8 @@
           <hr class="divider" style="margin: 4rem 0" />
 
           <p class="prose" style="font-size: var(--t-sm); color: var(--text-3)">
-            For a complete list, see my
-            <a href="https://scholar.google.com/citations?user=tRHay2QAAAAJ">Google Scholar</a> profile.
-            <span style="opacity: 0.6">·</span> BibTeX files are also available on request.
+            Research profiles: <a href="https://orcid.org/0009-0006-8909-1691">ORCID</a> ·
+            <a href="https://arxiv.org/a/herre_m_1">arXiv</a>.
           </p>
         </div>
       </section>
@@ -234,11 +269,11 @@
                 d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
               /></svg
           ></a>
-          <a href="https://scholar.google.com/citations?user=tRHay2QAAAAJ" aria-label="Google Scholar"
-            ><svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
-              <path
-                d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-2a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM0.21 10L12 0l11.79 10H18v1.07A8.96 8.96 0 0 0 12 8a8.96 8.96 0 0 0-6 3.07V10H0.21z"
-              /></svg
+          <a href="https://orcid.org/0009-0006-8909-1691" aria-label="ORCID"
+            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 9v8m4-8h2a4 4 0 0 1 0 8h-2z" />
+              <circle cx="8" cy="6.5" r=".7" fill="currentColor" stroke="none" /></svg
           ></a>
           <a href="mailto:markus.herre@tu-clausthal.de" aria-label="Email"
             ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
